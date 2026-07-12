@@ -1,0 +1,26 @@
+[
+  {
+    "id": "panelist-1",
+    "photo": "",
+    "fullName": "Dr. Neha Sinha",
+    "designation": "Innovation Advisor",
+    "organization": "Startup Chhattisgarh",
+    "profileIcons": []
+  },
+  {
+    "id": "panelist-2",
+    "photo": "",
+    "fullName": "Aman Verma",
+    "designation": "Founder Mentor",
+    "organization": "36INC",
+    "profileIcons": []
+  },
+  {
+    "id": "panelist-3",
+    "photo": "",
+    "fullName": "Prof. R. K. Tiwari",
+    "designation": "Entrepreneurship Faculty",
+    "organization": "IIM Raipur",
+    "profileIcons": []
+  }
+]
